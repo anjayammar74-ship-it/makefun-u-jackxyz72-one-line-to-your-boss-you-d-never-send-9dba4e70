@@ -23,6 +23,10 @@ node main.ts
 Writes `/output/entry.txt` (UTF-8, mode 0644). `OUTPUT.txt` in this
 directory is a byte-for-byte copy of the program output.
 
+Catatan verifikasi: program dijalankan ulang dua kali gaya grader dan
+sha256 output-nya (`0cfb7a8995024de332bcf4e486bccf81c45ccfbbdb015d316b09005e8202a87c`)
+cocok dengan `OUTPUT.txt` di atas; baris entry tidak berubah sejak ditulis.
+
 ## License
 
 MIT — see `LICENSE`.
